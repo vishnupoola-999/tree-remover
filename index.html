@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safe, Fast Tree Removal | TechWebs Automations Demo</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap"
+        rel="stylesheet">
+    <!-- Remix Icons for modern icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="ri-tree-fill"></i>
+                <span class="logo-text">Prime Tree Care</span>
+            </div>
+            <div class="nav-contact">
+                <a href="tel:+17824924640" class="nav-phone">
+                    <i class="ri-phone-fill"></i> (782) 492-4640
+                </a>
+                <a href="#" class="btn btn-primary btn-small" onclick="openBookingModal(event)">Get Quote</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <div class="trust-badge">
+                    <i class="ri-shield-check-fill"></i> 24/7 emergency response - Fully insured - Residential &
+                    commercial
+                </div>
+                <h1 class="headline">Safe, Fast Tree Removal <span class="highlight">In Your Area</span></h1>
+                <p class="subheadline">Licensed and insured crews standing by. We provide emergency storm service and
+                    same-day estimates to protect your property quickly and safely.</p>
+                <div class="hero-ctas">
+                    <a href="tel:+17824924640" class="btn btn-primary btn-large has-icon">
+                        <i class="ri-phone-fill"></i> Call Now: (782) 492-4640
+                    </a>
+                    <a href="#" class="btn btn-secondary btn-large" onclick="openBookingModal(event)">
+                        Request Free Quote
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Services Section (Moved Up) -->
+    <section class="services-section bg-light" id="services">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Our Premium Services</h2>
+                <p>Expert tree care focusing on safety, property protection, and thorough clean-up.</p>
+            </div>
+            <div class="service-grid">
+                <div class="service-card">
+                    <img src="https://picsum.photos/id/114/600/400" alt="Tree Removal" class="service-img">
+                    <div class="service-content">
+                        <h3>Tree Removal</h3>
+                        <p>Safe, strategic dismantling of dangerous or unwanted trees without damaging your landscape or
+                            structures.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <img src="https://picsum.photos/id/17/600/400" alt="Storm Cleanup" class="service-img">
+                    <div class="service-content">
+                        <h3>Emergency Storm Cleanup</h3>
+                        <p>Rapid response teams dispatch 24/7 to clear fallen timber and mitigate hazards after severe
+                            weather.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <img src="https://picsum.photos/id/10/600/400" alt="Pruning" class="service-img">
+                    <div class="service-content">
+                        <h3>Pruning & Trimming</h3>
+                        <p>Professional canopy management to improve tree health, enhance aesthetics, and prevent
+                            falling branches.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <img src="https://picsum.photos/id/292/600/400" alt="Stump Grinding" class="service-img">
+                    <div class="service-content">
+                        <h3>Stump Grinding</h3>
+                        <p>Complete below-ground stump and root removal, leaving your yard smooth and ready for new
+                            landscaping.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before & After Section -->
+    <section class="before-after-section" id="results">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Visible Results, Safer Homes</h2>
+                <p>See the difference professional tree care makes for your property's safety and curb appeal.</p>
+            </div>
+            <div class="bna-grid">
+                <div class="bna-card">
+                    <div class="bna-label before">Before</div>
+                    <img src="https://picsum.photos/id/18/800/600" alt="Overgrown Yard" class="bna-img">
+                    <div class="bna-caption">
+                        <p>Overgrown branches posing a risk to the roof and power lines during storms.</p>
+                    </div>
+                </div>
+                <div class="bna-card">
+                    <div class="bna-label after">After</div>
+                    <img src="https://picsum.photos/id/46/800/600" alt="Clean Yard" class="bna-img">
+                    <div class="bna-caption">
+                        <p>Hazards safely removed, property secured, and all debris hauled away completely.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Simple, Stress-Free Process</h2>
+                <p>From initial contact to final clean-up, we make tree care effortless.</p>
+            </div>
+            <div class="steps-container">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Call or Chat</h3>
+                        <p>Reach out by calling us directly or start an instant chat using the icon in the corner to
+                            begin.</p>
+                    </div>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Share Details</h3>
+                        <p>Let us know the issue and share photos. We'll provide a fast, accurate estimate and
+                            scheduling options.</p>
+                    </div>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>We Handle the Rest</h3>
+                        <p>Our licensed crews arrive on time, safely complete the job, haul away debris, and leave your
+                            yard pristine.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Small AI Assistant Info Block -->
+    <section class="small-ai-section bg-light">
+        <div class="container text-center">
+            <div class="ai-info-box">
+                <i class="ri-robot-2-line status-icon"></i>
+                <div>
+                    <h3>Instant Answers & Fast Quotes</h3>
+                    <p>Our smart assistant is online 24/7 to answer basic questions, review your photos, and help
+                        schedule a fast call-back from our quoting team.</p>
+                </div>
+                <button class="btn btn-outline-dark" onclick="toggleChatbot()">Start a Chat Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>What Our Customers Say</h2>
+                <p>Trusted by homeowners and businesses across the area.</p>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <i class="ri-double-quotes-l quote-icon"></i>
+                    <p>"A massive oak fell in our driveway after the storm. They responded immediately, quoted fairly,
+                        and the crew had it cleared away completely by the afternoon. Incredible service."</p>
+                    <div class="t-author">
+                        <strong>Sarah M.</strong>
+                        <span>Local Homeowner</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <i class="ri-double-quotes-l quote-icon"></i>
+                    <p>"Professional from start to finish. They brought down three dead pine trees near our roof without
+                        a single scratch to the house. The cleanup was so thorough you wouldn't know they were here."
+                    </p>
+                    <div class="t-author">
+                        <strong>David K.</strong>
+                        <span>Property Manager</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <i class="ri-double-quotes-l quote-icon"></i>
+                    <p>"The team was fast and safe. Their upfront pricing meant no surprises, and grinding the stumps
+                        left our yard perfectly ready for new grass. Highly recommend Prime Tree Care!"</p>
+                    <div class="t-author">
+                        <strong>Emily R.</strong>
+                        <span>Local Homeowner</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose-us bg-dark text-white">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Why Choose Us</h2>
+                <p>Unmatched professionalism and complete peace of mind.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="ri-award-fill"></i></div>
+                    <div class="feature-text">
+                        <h4>Licensed & Insured</h4>
+                        <p>Fully certified professionals carrying comprehensive liability and worker's comp.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="ri-price-tag-3-fill"></i></div>
+                    <div class="feature-text">
+                        <h4>Upfront, Honest Pricing</h4>
+                        <p>No hidden fees. You get clear, transparent estimates before any work begins.</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="ri-leaf-fill"></i></div>
+                    <div class="feature-text">
+                        <h4>Clean Job Sites</h4>
+                        <p>We pride ourselves on meticulous debris removal. We leave your yard cleaner than we found it.
+                        </p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="ri-flashlight-fill"></i></div>
+                    <div class="feature-text">
+                        <h4>Fast Scheduling & Emergency</h4>
+                        <p>Same-day evaluations and prioritized dispatch for perilous storm damage situations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-cta text-center">
+                <h2>Ready to secure your property?</h2>
+                <div class="footer-buttons">
+                    <a href="tel:+17824924640" class="btn btn-primary btn-large has-icon">
+                        <i class="ri-phone-fill"></i> Call Now: (782) 492-4640
+                    </a>
+                    <a href="mailto:techwebs.automations@gmail.com" class="btn btn-outline btn-large has-icon">
+                        <i class="ri-mail-send-fill"></i> Send us a message
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="agency-credit">Website & smart assistant powered by <strong>TechWebs Automations</strong>.</p>
+                <div class="footer-contact">
+                    <span><i class="ri-phone-line"></i> +1 (782) 492-4640</span>
+                    <span><i class="ri-mail-line"></i> techwebs.automations@gmail.com</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/17824924640?text=Hi,%20I%20need%20help%20with%20tree%20removal%20at%20my%20property."
+        target="_blank" class="whatsapp-float">
+        <i class="ri-whatsapp-line"></i>
+    </a>
+
+    <!-- Mobile Sticky Call Bar -->
+    <div class="mobile-sticky-bar">
+        <a href="tel:+17824924640" class="btn-sticky-call">
+            <i class="ri-phone-fill"></i> Call Now - (782) 492-4640
+        </a>
+    </div>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeBookingModal()"><i class="ri-close-line"></i></button>
+            <div class="modal-header">
+                <h3>Request Free Quote & Inspection</h3>
+                <p>Fill out the details below, and our team will get back to you shortly.</p>
+            </div>
+            <form id="bookingForm" onsubmit="submitBooking(event)">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>Your Name</label>
+                        <input type="text" id="b-name" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input type="tel" id="b-phone" required placeholder="(xxx) xxx-xxxx">
+                    </div>
+                    <div class="form-group full-width">
+                        <label>Property Address / ZIP</label>
+                        <input type="text" id="b-address" required placeholder="123 Main St">
+                    </div>
+                    <div class="form-group full-width">
+                        <label>Job Description</label>
+                        <textarea id="b-details" rows="3" required
+                            placeholder="Describe the tree issue, size, location, etc."></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>Preferred Date</label>
+                        <input type="date" id="b-date" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Time Window</label>
+                        <select id="b-time" required>
+                            <option value="">Select a time...</option>
+                            <option value="Morning">Morning (8am - 12pm)</option>
+                            <option value="Afternoon">Afternoon (12pm - 4pm)</option>
+                            <option value="Evening">Evening (4pm - 7pm)</option>
+                        </select>
+                    </div>
+                </div>
+                <div id="bookingSuccess" class="success-message" style="display:none;">
+                    <i class="ri-checkbox-circle-fill"></i> Request submitted! We'll contact you soon.
+                </div>
+                <button type="submit" class="btn btn-primary btn-large full-width" id="bookingSubmitBtn">Confirm
+                    Request</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Floating Chatbot Widget -->
+    <div class="chatbot-widget">
+        <!-- Chat Window -->
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chat-header">
+                <div class="avatars">
+                    <div class="avatar lillie">
+                        <svg viewBox="0 0 100 100" class="bot-svg-face">
+                            <rect x="15" y="25" width="70" height="60" rx="20" fill="#0b1c31" />
+                            <line x1="50" y1="25" x2="50" y2="10" stroke="#0b1c31" stroke-width="4" />
+                            <circle cx="50" cy="10" r="5" fill="#10b981" />
+                            <g class="eye-left">
+                                <circle cx="35" cy="50" r="14" fill="white" />
+                                <circle cx="35" cy="50" r="6" fill="#10b981" class="bot-pupil" />
+                            </g>
+                            <g class="eye-right">
+                                <circle cx="65" cy="50" r="14" fill="white" />
+                                <circle cx="65" cy="50" r="6" fill="#10b981" class="bot-pupil" />
+                            </g>
+                            <path d="M 40 70 Q 50 78 60 70" fill="none" stroke="white" stroke-width="4"
+                                stroke-linecap="round" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="chat-title">
+                    <h4>Tree Care Assistant</h4>
+                    <span class="status-online">Online 24/7</span>
+                </div>
+                <button class="chat-close" onclick="toggleChatbot()"><i class="ri-close-line"></i></button>
+            </div>
+            <div class="chat-body" id="chatbotBody">
+                <!-- Messages will be injected here -->
+            </div>
+            <div class="chat-input options-area" id="chatbotOptions">
+                <!-- Quick replies injected here -->
+            </div>
+            <div class="chat-input" style="border-top: none; padding-top: 0;">
+                <input type="text" id="chatInput" placeholder="Type a message..." onkeypress="handleChatInput(event)">
+                <button class="send-btn" onclick="sendChatMessage()"><i class="ri-send-plane-fill"></i></button>
+            </div>
+        </div>
+        <!-- Chat Toggler Button -->
+        <button class="chatbot-toggler" onclick="toggleChatbot()">
+            <div class="bot-icon">
+                <svg viewBox="0 0 100 100" class="bot-svg-face">
+                    <rect x="15" y="25" width="70" height="60" rx="20" fill="#0b1c31" />
+                    <line x1="50" y1="25" x2="50" y2="10" stroke="#0b1c31" stroke-width="4" />
+                    <circle cx="50" cy="10" r="5" fill="#10b981" />
+                    <g class="eye-left">
+                        <circle cx="35" cy="50" r="14" fill="white" />
+                        <circle cx="35" cy="50" r="6" fill="#10b981" class="bot-pupil" />
+                    </g>
+                    <g class="eye-right">
+                        <circle cx="65" cy="50" r="14" fill="white" />
+                        <circle cx="65" cy="50" r="6" fill="#10b981" class="bot-pupil" />
+                    </g>
+                    <path d="M 40 70 Q 50 78 60 70" fill="none" stroke="white" stroke-width="4"
+                        stroke-linecap="round" />
+                </svg>
+            </div>
+            <div class="unread-dot"></div>
+        </button>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="customCursor"></div>
+
+    <script>
+        // Simple scroll effect for navbar
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+
+        // --- Booking Modal Logic ---
+        function openBookingModal(e) {
+            if (e) e.preventDefault();
+            document.getElementById('bookingModal').classList.add('active');
+            document.body.style.overflow = 'hidden'; // prevent background scroll
+        }
+
+        function closeBookingModal() {
+            document.getElementById('bookingModal').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        function submitBooking(e) {
+            e.preventDefault();
+            // Simulate form submission
+            document.getElementById('bookingSubmitBtn').style.display = 'none';
+            document.querySelector('.form-grid').style.display = 'none';
+            document.getElementById('bookingSuccess').style.display = 'flex';
+
+            // In a real app, this would be an AJAX call or opening a mailto: link
+            // window.location.href = `mailto:techwebs.automations@gmail.com?subject=Tree Removal Quote Request`;
+
+            setTimeout(() => {
+                closeBookingModal();
+                // Reset form for next time
+                setTimeout(() => {
+                    document.getElementById('bookingForm').reset();
+                    document.getElementById('bookingSubmitBtn').style.display = 'block';
+                    document.querySelector('.form-grid').style.display = 'grid';
+                    document.getElementById('bookingSuccess').style.display = 'none';
+                }, 500);
+            }, 3000);
+        }
+
+        // Close modal if clicked outside
+        window.onclick = function (event) {
+            const modal = document.getElementById('bookingModal');
+            if (event.target == modal) {
+                closeBookingModal();
+            }
+        }
+
+        // --- Chatbot Logic ---
+        const chatbotWindow = document.getElementById('chatbotWindow');
+        const chatbotBody = document.getElementById('chatbotBody');
+        const chatInput = document.getElementById('chatInput');
+        const chatbotOptions = document.getElementById('chatbotOptions');
+        const chatbotToggler = document.querySelector('.chatbot-toggler');
+        let chatStep = 0;
+        let isChatOpen = false;
+
+        function toggleChatbot() {
+            isChatOpen = !isChatOpen;
+            chatbotWindow.classList.toggle('active');
+
+            // Hide notification dot when opened
+            if (isChatOpen) {
+                const dot = document.querySelector('.unread-dot');
+                if (dot) dot.style.display = 'none';
+            }
+
+            // Start sequence if it's the first time
+            if (isChatOpen && chatStep === 0) {
+                setTimeout(startChatSequence, 500);
+            }
+        }
+
+        function appendMessage(sender, text, isHtml = false) {
+            const msgDiv = document.createElement('div');
+            msgDiv.className = `message ${sender === 'ai' ? 'ai-message' : 'user-message'}`;
+            if (isHtml) {
+                msgDiv.innerHTML = text;
+            } else {
+                msgDiv.innerHTML = `<p>${text}</p>`;
+            }
+            chatbotBody.appendChild(msgDiv);
+            scrollToBottom();
+        }
+
+        function showTypingIndicator() {
+            const indicator = document.createElement('div');
+            indicator.className = 'message ai-message typing-indicator';
+            indicator.id = 'typingIndicator';
+            indicator.innerHTML = `<span></span><span></span><span></span>`;
+            chatbotBody.appendChild(indicator);
+            scrollToBottom();
+        }
+
+        function removeTypingIndicator() {
+            const indicator = document.getElementById('typingIndicator');
+            if (indicator) indicator.remove();
+        }
+
+        function scrollToBottom() {
+            chatbotBody.scrollTop = chatbotBody.scrollHeight;
+        }
+
+        function setOptions(options) {
+            chatbotOptions.innerHTML = '';
+            if (options.length === 0) {
+                chatbotOptions.style.display = 'none';
+                return;
+            }
+            chatbotOptions.style.display = 'flex';
+            options.forEach(opt => {
+                const btn = document.createElement('button');
+                btn.className = 'option-btn';
+                btn.textContent = opt.text;
+                btn.onclick = () => {
+                    appendMessage('user', opt.text);
+                    setOptions([]); // clear options
+                    handleAIResponse(opt.value);
+                };
+                chatbotOptions.appendChild(btn);
+            });
+            scrollToBottom();
+        }
+
+        function handleChatInput(e) {
+            if (e.key === 'Enter' && chatInput.value.trim() !== '') {
+                sendChatMessage();
+            }
+        }
+
+        function sendChatMessage() {
+            const text = chatInput.value.trim();
+            if (text === '') return;
+
+            appendMessage('user', text);
+            chatInput.value = '';
+            setOptions([]); // Clear any quick replies
+
+            // Trigger AI response based on current step
+            handleAIResponse(text);
+        }
+
+        // --- Simulated AI Chat Flow ---
+        function startChatSequence() {
+            chatStep = 1;
+            showTypingIndicator();
+            setTimeout(() => {
+                removeTypingIndicator();
+                appendMessage('ai', "Hi! Have a question about a tree on your property or want a quick quote?");
+
+                setTimeout(() => {
+                    showTypingIndicator();
+                    setTimeout(() => {
+                        removeTypingIndicator();
+                        setOptions([
+                            { text: "I need a quote", value: "quote" },
+                            { text: "Emergency removal", value: "emergency" },
+                            { text: "Just a question", value: "question" }
+                        ]);
+                    }, 1000);
+                }, 800);
+            }, 1000);
+        }
+
+        function handleAIResponse(userInput) {
+            showTypingIndicator();
+            setTimeout(() => {
+                removeTypingIndicator();
+
+                if (userInput === 'quote' || userInput === 'emergency') {
+                    chatStep = 2;
+                    appendMessage('ai', "I can help with that. Could you briefly describe the issue, and provide your address or ZIP code so we can check our local schedule?");
+                }
+                else if (chatStep === 2) {
+                    chatStep = 3;
+                    appendMessage('ai', "Got it. So our crew knows what to expect, do you happen to have a photo of the tree/yard you can share? It really helps us give an accurate quote.");
+
+                    setTimeout(() => {
+                        showTypingIndicator();
+                        setTimeout(() => {
+                            removeTypingIndicator();
+                            setOptions([
+                                { text: "Upload photo later", value: "skip" }
+                            ]);
+                        }, 1200);
+                    }, 800);
+                }
+                else if (chatStep === 3) {
+                    chatStep = 4;
+                    appendMessage('ai', "Perfect. Please pick a day and time window that works best for you, and one of our experts will call back to confirm the details.");
+                    setTimeout(() => {
+                        appendMessage('ai', '<button class="btn btn-primary btn-small" onclick="openBookingModal(event)" style="margin-top:0.5rem">Open Booking Calendar</button>', true);
+                    }, 800);
+                }
+                else {
+                    // Generic fallback for any other input
+                    appendMessage('ai', "Thanks for the details. Our dispatch team will review this. Is there anything else you need to add?");
+                    setOptions([
+                        { text: "Book an estimate", value: "quote" },
+                        { text: "No, thanks", value: "end" }
+                    ]);
+                }
+            }, 1500); // simulated thinking delay
+        }
+
+        // Trigger notification dot after 3 seconds if not opened
+        setTimeout(() => {
+            if (!isChatOpen) {
+                const dot = document.querySelector('.unread-dot');
+                if (dot) dot.style.display = 'block';
+            }
+        }, 3000);
+
+        // --- Custom Cursor Logic (Desktop only) ---
+        if (window.matchMedia("(pointer: fine)").matches) {
+            const cursor = document.getElementById('customCursor');
+
+            document.addEventListener('mousemove', (e) => {
+                cursor.style.left = e.clientX + 'px';
+                cursor.style.top = e.clientY + 'px';
+            });
+
+            const interactiveElements = document.querySelectorAll('a, button, input, select, textarea');
+            interactiveElements.forEach(el => {
+                el.addEventListener('mouseenter', () => cursor.classList.add('hover'));
+                el.addEventListener('mouseleave', () => cursor.classList.remove('hover'));
+            });
+
+            // Show cursor only when mouse moves
+            document.addEventListener('mouseenter', () => cursor.style.opacity = 1);
+            document.addEventListener('mouseleave', () => cursor.style.opacity = 0);
+        } else {
+            document.getElementById('customCursor').style.display = 'none';
+        }
+    </script>
+</body>
+
+</html>
